@@ -1,4 +1,4 @@
-## Hi there 👋
+## hi.
 
 my name is stefan. i'm a 20 yr old student, currently studying cs at the university of szeged.
 some stuff about me:
